@@ -19,3 +19,5 @@ smoke 全绿才允许合并；p0 用例失败直接阻断发布。
 Ubuntu 环境下的 chromedriver 路径与 Windows 不同。
 Selenium 4.6+ 自带 Selenium Manager 会自动下载匹配驱动，建议删掉 `CHROME_DRIVER` 环境变量。
 
+
+
