@@ -35,3 +35,4 @@ def ensure_dirs():
     """确保输出目录存在"""
     for path in (REPORT_DIR, SCREENSHOT_DIR, LOG_DIR):
         os.makedirs(path, exist_ok=True)
+
