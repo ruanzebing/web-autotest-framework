@@ -127,3 +127,4 @@ class BasePage:
         path = os.path.join(SCREENSHOT_DIR, f"{name}.png")
         self.driver.save_screenshot(path)
         return path
+

@@ -108,3 +108,4 @@ class BaiduMapPage(BasePage):
 
     def has_traffic_panel(self, timeout=10) -> bool:
         return self.exists(self.TRAFFIC_LIVE, timeout=timeout)
+
