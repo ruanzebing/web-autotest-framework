@@ -28,3 +28,4 @@ def test_route_entry_available(self, driver):
 | `smoke` | 核心主流程，每次提交都跑 |
 | `regression` | 全量回归，每日构建跑 |
 | `p0` | 致命级，失败必须阻断发布 |
+

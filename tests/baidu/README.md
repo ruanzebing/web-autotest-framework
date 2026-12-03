@@ -14,3 +14,4 @@
 | `test_traffic_panel_open` | 路况按钮可打开实时路况面板 | regression |
 
 新增用例只需在 `testdata/baidu_map.yaml` 追加数据，**无需改动代码**。
+

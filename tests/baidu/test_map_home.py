@@ -53,3 +53,4 @@ class TestBaiduMapTraffic:
         assert page.has_traffic_control(), "工具条未找到【路况】按钮"
         page.open_traffic()
         assert page.has_traffic_panel(), "点击【路况】后未出现实时路况面板"
+
