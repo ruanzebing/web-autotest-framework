@@ -58,3 +58,4 @@ def pytest_runtest_makereport(item, call):
         log.warning("已保存失败截图：%s", path)
     except Exception as err:
         log.error("截图失败：%s", err)
+
