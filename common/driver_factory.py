@@ -49,3 +49,4 @@ def create_driver() -> webdriver.Chrome:
         pass
 
     return driver
+

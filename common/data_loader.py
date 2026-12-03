@@ -22,3 +22,4 @@ def load_cases(relative_path: str, key: str = "cases"):
     data = load_yaml(relative_path)
     cases = data[key] if isinstance(data, dict) else data
     return cases, [c.get("id", str(i)) for i, c in enumerate(cases)]
+
